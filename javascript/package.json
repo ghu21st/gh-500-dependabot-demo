@@ -5,7 +5,7 @@
   "license": "MIT",
   "dependencies": {
     "hot-formula-parser": "^4.0.0",
-    "lodash": "^4.17.20"
+    "lodash": "^4.18.1"
   },
   "MyPersonal_Access_Token": "ghp_0123456789abcdefghijklmnopqrstuvwxyz0123",
 	"MyDemo_GitHub_Token": "github_pat_11AAAAAAA0123456789_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789AbCdEfGhIjKlMnOpQrStUvWxYz",
